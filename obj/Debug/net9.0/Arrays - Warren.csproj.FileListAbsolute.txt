@@ -1,0 +1,14 @@
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\bin\Debug\net9.0\Arrays - Warren.exe
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\bin\Debug\net9.0\Arrays - Warren.deps.json
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\bin\Debug\net9.0\Arrays - Warren.runtimeconfig.json
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\bin\Debug\net9.0\Arrays - Warren.dll
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\bin\Debug\net9.0\Arrays - Warren.pdb
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\obj\Debug\net9.0\Arrays - Warren.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\obj\Debug\net9.0\Arrays - Warren.AssemblyInfoInputs.cache
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\obj\Debug\net9.0\Arrays - Warren.AssemblyInfo.cs
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\obj\Debug\net9.0\Arrays - Warren.csproj.CoreCompileInputs.cache
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\obj\Debug\net9.0\Arrays - Warren.dll
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\obj\Debug\net9.0\refint\Arrays - Warren.dll
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\obj\Debug\net9.0\Arrays - Warren.pdb
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\obj\Debug\net9.0\Arrays - Warren.genruntimeconfig.cache
+C:\Users\warre\OneDrive\Desktop\C# work\School work\Class work\Arrays - Warren\obj\Debug\net9.0\ref\Arrays - Warren.dll
